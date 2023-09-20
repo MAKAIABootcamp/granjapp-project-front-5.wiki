@@ -12,3 +12,7 @@ El equipo se baso en 3 formatos para entregar la propuesta de valor de nuestro p
 [MAPA DE NECESIDADES.pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668249/MAPA.DE.NECESIDADES.pdf)
 
 [LIENZO PROPUESTA DE VALOR.pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668250/LIENZO.PROPUESTA.DE.VALOR.pdf)
+
+[LIENZO PROPUESTA DE VALOR .pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668302/LIENZO.PROPUESTA.DE.VALOR.pdf)
+
+
