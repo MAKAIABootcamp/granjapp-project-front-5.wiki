@@ -1,18 +1,9 @@
-Welcome to the granjapp-project-front-5 wiki! 
+Bienvenidos al proyecto Granjapp
 
 ![logoGranjapp](https://github.com/MAKAIABootcamp/granjapp-project-front-5/assets/131899846/1e29d6e7-847f-43ee-a67b-be370bb2464b)
 
 
-El equipo se baso en 3 formatos para entregar la propuesta de valor de nuestro proyecto:
+Granjapp es una plataforma virtual que busca poner a la mano del campesino la tecnología para tener un mayor alcance hacia el consumidor final de sus productos, este proyecto se dio a raíz de una problemática que se viene presentando en el país desde hace mucho tiempo y es el rol de un intermediario para que ellos puedan vender sus productos, acarreando problemáticas como vender el producto a menor precio de producción, pocas garantías de vender el producto, dando como consecuencias baja calidad de vida del campesino, aumentar el traslado del campesino hacia la ciudad, disminución de las personas que quieran seguir trabajando el campo, entre otras.
 
-1. Mapa de necesidades: Muestra las necesidades y los por qué de cada necesidad, según lo que observamos en la problemática principal.
-2. Mapa de empatía: Ponernos en los zapatos de uno de los clientes principales, el cual es el proveedor de los productos, saber cómo piensa, qué siente, qué oye, qué ve, nos ayuda a identificar de qué manera como plataforma intermediaria entre el productor y el consumidor final, las herramientas que permiten mejorar la calidad de vida de los mismos.
-3. Propuesta de valor: Se muestra lo que se ofrece como plataforma, los servicios, cuáles son los problemas que podemos solucionar, el valor agregado que puede encontrar con la plataforma.
-
-[MAPA DE NECESIDADES.pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668249/MAPA.DE.NECESIDADES.pdf)
-
-[MAPA DE EMPATÍA SIMPLE.pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668306/MAPA.DE.EMPATIA.SIMPLE.pdf)
-
-[LIENZO PROPUESTA DE VALOR .pdf](https://github.com/MAKAIABootcamp/granjapp-project-front-5/files/12668302/LIENZO.PROPUESTA.DE.VALOR.pdf)
-
+A través de la plataforma, se conecta al productor con el consumidor final, vendiendo sus productos a precios justos, quedando con toda la ganancia, mejorando la calidad de vida de los mismos, poder mejorar las finanzas, entregar el producto en la mejor calidad posible.
 
