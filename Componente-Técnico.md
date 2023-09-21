@@ -4,5 +4,12 @@ La base principal del proyecto es diseño mobile, ya que sabemos bien que los ca
 
 ## Herramientas empleadas
 * React Redux
+* React Toolkit
+* React Router
+* Firebase
+* Firestore
+* Sweet alert
+* Sass
+* Material UI
 
 ## Características
