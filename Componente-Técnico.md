@@ -14,5 +14,7 @@ La base principal del proyecto es diseño mobile, ya que sabemos bien que los ca
 
 ## Características
 ### Ingreso y registro
-### Home
+### Visualización de productos 
+### Visualización de tiendas
+### Visualización de categorías
 ### Foro
