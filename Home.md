@@ -1,4 +1,4 @@
-Bienvenidos al proyecto Granjapp
+#Bienvenidos al proyecto Granjapp
 
 ![logoGranjapp](https://github.com/MAKAIABootcamp/granjapp-project-front-5/assets/131899846/1e29d6e7-847f-43ee-a67b-be370bb2464b)
 
