@@ -13,3 +13,6 @@ La base principal del proyecto es diseño mobile, ya que sabemos bien que los ca
 * Material UI
 
 ## Características
+### Ingreso y registro
+### Home
+### Foro
