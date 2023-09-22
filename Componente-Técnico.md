@@ -16,7 +16,7 @@ La base principal del proyecto es diseño mobile, ya que sabemos bien que los ca
 ### Ingreso y registro
 El registro se hace mediante la base de datos de Firestore, allí se guarda la información tomando datos base, como lo son nombre, correo y una foto de perfil; el inicio de sesión se puede hacer con métodos como google, facebook, mensaje de texto o de manera tradicional.
 
-###Home 
+### Home 
 Por medio de la vista del home se puede acceder a 3 categorías: Visualización de productos, tiendas y categorías. Además de acceso directo a un foro.
 
 ### Visualización de productos
